@@ -1,0 +1,98 @@
+.cruise-card {
+    align-items: stretch;
+    background: #ffffff;
+    border: 1px solid #dce5eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgb(16 42 67 / 8%);
+    color: #243b53;
+    display: flex;
+    margin: 24px auto;
+    max-width: 960px;
+    overflow: hidden;
+}
+
+.cruise-card-image {
+    background: #eaf1f5;
+    min-height: 320px;
+    object-fit: cover;
+    width: 38%;
+}
+
+.cruise-card-content {
+    flex: 1;
+    padding: 24px;
+}
+
+.cruise-card-heading {
+    align-items: flex-start;
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+}
+
+.cruise-card-heading h2 {
+    color: #102a43;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.cruise-card-type {
+    color: #168aad;
+    font-weight: 600;
+    margin: 6px 0 0;
+}
+
+.cruise-card-year {
+    background: #e6f4f7;
+    border-radius: 999px;
+    color: #126782;
+    flex-shrink: 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 6px 12px;
+}
+
+.cruise-card-country {
+    color: #627d98;
+    font-size: 0.9rem;
+    margin: 12px 0 0;
+}
+
+.cruise-card-details {
+    border-top: 1px solid #e2e8f0;
+    display: grid;
+    gap: 14px;
+    margin: 18px 0 0;
+    padding-top: 16px;
+}
+
+.cruise-card-details dt {
+    color: #102a43;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.cruise-card-details dd {
+    color: #486581;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .cruise-card {
+        flex-direction: column;
+        margin: 16px;
+    }
+
+    .cruise-card-image {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        width: 100%;
+    }
+
+    .cruise-card-content {
+        padding: 20px;
+    }
+}

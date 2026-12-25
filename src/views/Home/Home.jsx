@@ -1,8 +1,14 @@
+import CruiseCard from '../../component/CruiseCard/CruiseCard';
+import CruiseData from './../../data.json';
+
 function Home() {
     return (
         <>
-            <h1>Welcome to Our Website</h1>
-            <p>We are happy to have you here!</p>
+            {
+                CruiseData.map((cruise, index) => (
+                    <CruiseCard key={index} cruise={cruise} />
+                ))
+            }
         </>
     );
 }

@@ -6,7 +6,8 @@
         "country_of_origin": "India",
         "purpose": "Aircraft operations and naval defence",
         "travel": "Indian Ocean and maritime deployments",
-        "operations": "Naval exercises and maritime security"
+        "operations": "Naval exercises and maritime security",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/IAC1_Vikrant_at_Cochin.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
         "name": "INS Arihant",
@@ -15,7 +16,8 @@
         "country_of_origin": "India",
         "purpose": "Strategic deterrence and underwater operations",
         "travel": "Indian Ocean and strategic patrols",
-        "operations": "Submarine patrols and nuclear deterrence"
+        "operations": "Submarine patrols and nuclear deterrence",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGrCfjhZGDIsVteAuGqDpl-dEMC6jgHrlE0RkiJiArMcEWwZcODFiXn8k&s=10"
     },
     {
         "name": "INS Kolkata",
@@ -24,7 +26,8 @@
         "country_of_origin": "India",
         "purpose": "Surface warfare and naval defence",
         "travel": "Indian Ocean and maritime deployments",
-        "operations": "Naval exercises and surface combat operations"
+        "operations": "Naval exercises and surface combat operations",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/201117-N-NC885-1128_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
         "name": "INS Shivalik",
@@ -33,7 +36,8 @@
         "country_of_origin": "India",
         "purpose": "Multi-role frigate for naval operations",
         "travel": "Indian Ocean and maritime patrols",
-        "operations": "Naval exercises and anti-submarine warfare"
+        "operations": "Naval exercises and anti-submarine warfare",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/INS_Shivalik_F-47_during_joint_operations_with_U.S._Navy_%28200720-N-KO930-1027%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
         "name": "INS Kamorta",
@@ -42,7 +46,8 @@
         "country_of_origin": "India",
         "purpose": "Anti-submarine warfare and coastal defence",
         "travel": "Indian Ocean and coastal patrols",
-        "operations": "Naval exercises and anti-submarine operations"
+        "operations": "Naval exercises and anti-submarine operations",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/INS_Kamorta_%28P28%29_corvette_at_sea.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
         "name": "INS Chennai",
@@ -51,7 +56,8 @@
         "country_of_origin": "India",
         "purpose": "Naval warfare and defence",
         "travel": "Maritime deployments",
-        "operations": "Naval exercises and security operations"
+        "operations": "Naval exercises and security operations",
+        "image": "https://vajiramias.sgp1.cdn.digitaloceanspaces.com/wp/current-affairs/2025/04/ins_chennai.webp?v=2"
     },
     {
         "name": "INS Satpura",
@@ -60,7 +66,8 @@
         "country_of_origin": "India",
         "purpose": "Multi-role frigate for naval operations",
         "travel": "Indian Ocean and maritime patrols",
-        "operations": "Naval exercises and anti-submarine warfare"
+        "operations": "Naval exercises and anti-submarine warfare",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/INS_Satpura_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
         "name": "INS Vikramaditya",
@@ -69,6 +76,7 @@
         "country_of_origin": "India",
         "purpose": "Aircraft operations and naval defence",
         "travel": "Indian Ocean and maritime deployments",
-        "operations": "Naval exercises and maritime security"
+        "operations": "Naval exercises and maritime security",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/INS_Vikramaditya_%28R33%29_with_a_Sea_Harrier.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     }
 ]
