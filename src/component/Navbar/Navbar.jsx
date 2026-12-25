@@ -1,6 +1,25 @@
+import Router from "react-router";
+import { Link } from "react-router";
+import "./Navbar.css";
+
 function Navbar() {
-    return (
-        <></>
+     const  links = [
+        { label: "Home", path: "/ "},
+        { label: "Contact", path: "/Contact" },
+    ];
+
+    return( 
+        <>
+            <nav className="navbar">
+                <div>
+                    {
+                        links.map((link) => (
+                            <Link to={link.path}>{link.label}</Link>
+                        ))
+                    }
+                </div>
+            </nav>
+        </>
     );
 }
 
