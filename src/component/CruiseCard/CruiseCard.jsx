@@ -33,6 +33,10 @@ function CruiseCard({index, cruise }) {
                         <dt>Operations</dt>
                         <dd>{cruise.operations}</dd>
                     </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd>{cruise.price}</dd>
+                    </div>
                 </div>
             </div>
         </div>
